@@ -1,0 +1,29 @@
+{
+  "name": "rocket-blast-game",
+  "version": "1.0.0",
+  "description": "RocketBlastGame - 火箭大爆炸遊戲合約",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network bsc",
+    "test": "hardhat test"
+  },
+  "keywords": [
+    "blockchain",
+    "game",
+    "solidity",
+    "bsc"
+  ],
+  "author": "RocketBlastGame Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "ethers": "^6.13.4",
+    "hardhat": "^2.22.19",
+    "vercel": "^54.14.5"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.6"
+  }
+}

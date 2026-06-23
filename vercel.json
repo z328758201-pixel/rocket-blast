@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "index.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ],
+  "name": "rocket-blast-game",
+  "outputDirectory": ".",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build"
+}
